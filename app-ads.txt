@@ -1,0 +1,8 @@
+# Hurda Fabrikası — app-ads.txt şablonu
+# Bu dosyayı Gizlilik Politikanızın bulunduğu alan adının KÖK dizinine koyun:
+#   https://alanadiniz.com/app-ads.txt
+#
+# AdMob panelinde (Uygulamalar → Tüm uygulamaları görüntüle → app-ads.txt)
+# kendi yayıncı kimliğinizi alıp aşağıdaki XXXXXXXXXXXXXXXX yerine yapıştırın:
+
+google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
